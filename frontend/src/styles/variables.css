@@ -1,0 +1,70 @@
+/* CSS Design System Variables */
+
+:root {
+  /* Fonts */
+  --font-display: 'Outfit', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  /* Theme: Dark Mode (Default Pink/Purple Cosmos) */
+  --bg-primary: hsl(280, 50%, 4%);
+  --bg-secondary: hsl(282, 35%, 6%);
+  --bg-tertiary: hsl(284, 25%, 10%);
+  
+  --text-primary: hsl(300, 30%, 98%);
+  --text-secondary: hsl(300, 15%, 80%);
+  --text-muted: hsl(300, 10%, 60%);
+  
+  --accent-purple: hsl(285, 95%, 65%);
+  --accent-purple-glow: hsla(285, 95%, 65%, 0.15);
+  --accent-indigo: hsl(310, 95%, 62%); /* Vibrant Violet-Magenta */
+  --accent-cyan: hsl(340, 95%, 60%);   /* Vibrant Neon Hot Pink */
+  --accent-cyan-glow: hsla(340, 95%, 60%, 0.15);
+  
+  --border-color: hsla(300, 20%, 60%, 0.08);
+  --border-color-glow: hsla(340, 95%, 60%, 0.25);
+  --glass-bg: rgba(20, 10, 25, 0.6);   /* Purple-tinted translucent background */
+  --glass-border: rgba(255, 255, 255, 0.05);
+  --glass-shadow: rgba(0, 0, 0, 0.4);
+
+  /* Common Spacing & Dimensions */
+  --header-height: 80px;
+  --max-width: 1200px;
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 9999px;
+  
+  /* Standard Transitions */
+  --transition-fast: 0.15s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-normal: 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-slow: 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  
+  /* Gradients */
+  --gradient-aurora: linear-gradient(135deg, var(--accent-indigo) 0%, var(--accent-purple) 50%, var(--accent-cyan) 100%);
+  --gradient-dark: linear-gradient(180deg, var(--bg-primary) 0%, var(--bg-secondary) 100%);
+  --gradient-card: linear-gradient(145deg, hsla(284, 25%, 8%, 0.6) 0%, hsla(284, 25%, 4%, 0.7) 100%);
+}
+
+/* Light Theme Variables Toggle (Vibrant Lavender-Pink) */
+[data-theme="light"] {
+  --bg-primary: hsl(300, 30%, 98%);
+  --bg-secondary: hsl(300, 30%, 95%);
+  --bg-tertiary: hsl(300, 20%, 90%);
+  
+  --text-primary: hsl(280, 50%, 4%);
+  --text-secondary: hsl(280, 25%, 25%);
+  --text-muted: hsl(280, 15%, 45%);
+  
+  --accent-purple: hsl(285, 85%, 55%);
+  --accent-purple-glow: hsla(285, 85%, 55%, 0.08);
+  --accent-indigo: hsl(310, 85%, 52%);
+  --accent-cyan: hsl(340, 85%, 50%);
+  --accent-cyan-glow: hsla(340, 85%, 50%, 0.08);
+  
+  --border-color: hsla(280, 20%, 10%, 0.06);
+  --border-color-glow: hsla(340, 85%, 52%, 0.15);
+  --glass-bg: rgba(255, 248, 255, 0.65);
+  --glass-border: rgba(0, 0, 0, 0.06);
+  --glass-shadow: rgba(135, 31, 135, 0.08);
+  --gradient-card: linear-gradient(145deg, rgba(255, 255, 255, 0.7) 0%, rgba(253, 248, 255, 0.8) 100%);
+}

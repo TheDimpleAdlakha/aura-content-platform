@@ -1,0 +1,13 @@
+{
+  "name": "premium-blog-content-platform",
+  "version": "1.0.0",
+  "description": "A high-end Blog and Content Platform with a React SPA frontend and a Spring Boot Java backend.",
+  "scripts": {
+    "install:frontend": "cd frontend && npm install",
+    "dev:frontend": "cd frontend && npm run dev",
+    "start": "npm run dev:frontend"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
