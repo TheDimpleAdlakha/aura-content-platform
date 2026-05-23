@@ -132,7 +132,7 @@ public class BlogService {
             // If the slug is not a number, try matching ID elements or default to search
             List<BlogPost> all = blogPostRepository.findAll();
             BlogPost match = all.stream()
-                    .filter(p -> p.getTitle().toLowerCase().replace(/[^a-z0-9]+/g, "-").equals(slug))
+                    .filter(p -> p.getTitle().toLowerCase().replaceAll("[^a-z0-9]+", "-").equals(slug))
                     .findFirst()
                     .orElseThrow(() -> new ResourceNotFoundException("Story with slug " + slug + " was not found."));
             
