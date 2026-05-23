@@ -1,0 +1,34 @@
+# Dependencies
+frontend/node_modules/
+node_modules/
+
+# Production Builds
+frontend/dist/
+dist/
+
+# Java Spring Boot Target and Binaries
+backend-spring-boot/target/
+backend-spring-boot/bin/
+*.class
+*.jar
+*.war
+
+# IDEs & System Junk
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+.DS_Store
+Thumbs.db
+.gradle/
+.settings/
+.project
+.classpath
+
+# Logs and runtime databases
+*.log
+backend-spring-boot/db/
+*.db
